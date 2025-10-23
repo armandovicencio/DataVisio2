@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Data
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Models
+models/*.pt
+!models/.gitkeep
